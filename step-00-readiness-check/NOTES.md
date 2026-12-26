@@ -14,10 +14,10 @@
 
 | Skill | Result on my Windows computer |
 | --- | --- |
-| work-checker | **Failed**: 35 of 38 tests passed |
-| practice-questions | **Failed**: the self-test crashed before the end |
+| work-checker | 35 of 38 tests passed. The other 3 hit a Windows problem in the skill itself. With a workaround: 38 of 38 |
+| practice-questions | Stopped partway because of a Windows problem in the skill itself. With a workaround: 29 of 29 |
 
-Why they failed on Windows (the cause is in the skills' code, not in my setup):
+What the Windows problems are (the cause is in the skills' code, not in my setup):
 
 1. **Text encoding:** the self-tests write or read some files in Windows' default encoding, and the other side uses UTF-8.
 2. **The name of npm:** on Windows it is `npm.cmd`, but work-checker starts `npm`, so it can't run the typecheck or the tests.
@@ -31,9 +31,9 @@ I took these checks with Claude, who explained the words before each test.
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | **Not yet.** Fork, clone and reading a diff are done. Still to do: commit, tag and push this file myself | Claude's explanations in the chat |
+| 1. Git and GitHub | **Yes, with help.** Fork, clone, reading a diff, commit and push are done. The `step-00-done` tag is on the last commit of this file | Claude's explanations in the chat |
 | 2. The terminal | **Yes, second try**, after Claude explained why a new window doesn't have the variable | Claude's explanations in the chat |
-| 3. Reading TypeScript | **Not yet.** I got the schema and `await` questions on a second try, but `if (!...)` is not clear yet | Claude's explanations in the chat. To read: book 13.6, then take the test again |
+| 3. Reading TypeScript | **Yes, with help, after several tries.** `if (!res.ok)` was the hard part. I ran small `node` commands to see it, then answered a new question correctly | Claude's explanations in the chat. Still to read: book 13.6 |
 | 4. HTTP, JSON and APIs | **Yes, with help** on the words and the `Authorization: Bearer` header | Claude's explanations in the chat |
 | 5. SQL basics | **Yes, second try**, with the test split into steps (I missed `WHERE` the first time) | Claude's explanations in the chat |
 | 6. Keeping secrets safe | **Yes, second try**, after Claude explained rotating a key | Claude's explanations in the chat |
@@ -41,6 +41,8 @@ I took these checks with Claude, who explained the words before each test.
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+- What I learned: commit aur push karna, aur yeh ke Claude ko ijazat dene se pehle dekhna chahiye ke kuch badlega ya bahar jayega.
+- What was hard, and how I got past it: `if` aur `!` wala code, main baar baar ulta jawab de rahi thi. Alarm wali kahani aur khud command chala kar samajh aaya.
+- What I will learn next on my own: TypeScript ka code parhna, taake step 1 mein apna MCP server samajh kar bana sakun.
+
+Claude ne yeh teen lines likhne mein madad ki. Main ne parh kar check kiya ke yeh mere liye sach hain.
