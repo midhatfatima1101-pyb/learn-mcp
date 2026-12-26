@@ -41,8 +41,8 @@ I took these checks with Claude, who explained the words before each test.
 
 ## Reflection
 
-- What I learned: commit aur push karna, aur yeh ke Claude ko ijazat dene se pehle dekhna chahiye ke kuch badlega ya bahar jayega.
-- What was hard, and how I got past it: `if` aur `!` wala code, main baar baar ulta jawab de rahi thi. Alarm wali kahani aur khud command chala kar samajh aaya.
-- What I will learn next on my own: TypeScript ka code parhna, taake step 1 mein apna MCP server samajh kar bana sakun.
+- What I learned: how to commit and push my work, and to check whether something will change or leave my computer before I give Claude permission.
+- What was hard, and how I got past it: code with `if` and `!`. I kept giving the opposite answer. The alarm story and running the commands myself helped me understand it.
+- What I will learn next on my own: how to read TypeScript code, so that I understand my own MCP server when I build it in step 1.
 
-Claude ne yeh teen lines likhne mein madad ki. Main ne parh kar check kiya ke yeh mere liye sach hain.
+Claude helped me write these three lines. I read them and checked that they are true for me.
