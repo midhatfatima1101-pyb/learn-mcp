@@ -1,8 +1,8 @@
 # Lesson progress
 
-- Step: 03, Resources and Prompts (`step-03-resources-and-prompts/`), not started.
-- Last piece finished: step 02. `learn-mcp-step-02` is live and works in Claude and ChatGPT, and 14 tests pass. The learner explained why `delete_note` keeps its destructive hint.
-- Next task: check that the tag `step-02-done` is there, then open step 03. The practice questions of steps 01 and 02 are not done yet (they are optional).
-- How we work: easy Roman Urdu, one small task at a time, with everyday examples. The learner makes the small files by hand with File Explorer and Notepad, not with Run buttons. Keep testing short.
-- The learner wants to do more of the work alone. In step 03 let them copy step 02, create the KV namespace on the Cloudflare website, run `npm run deploy`, and write a small part of the code.
-- Ideas to check again: a tool has fields, a field has no tools (`delete_note` against `followUpDate`); what KV does and why memory is not enough; how `tools.ts` uses `note-schema.ts`; the code in `notes-store.ts` was never explained.
+- Step: 04, Adding Authorization with Better Auth and D1 (`step-04-auth/`), not started.
+- Last piece finished: step 03. `learn-mcp-step-03` is live; tools, resources and the prompt work in Claude, and only the tools show in ChatGPT. 19 tests pass. The learner said who picks each: a chatbot picks a tool, a person picks a resource or a prompt. Claude wrote most of the code at their request.
+- Next task: check that the tag `step-03-done` is there, then open step 04. The practice questions of steps 01 to 03 are not done yet (they are optional).
+- How we work: tell the learner what and why BEFORE each piece, then show how it was done (checks too), and go on only when they say so; say why each piece is done and what its aim is; when Claude does the work, it then lists the steps file by file (old code, new code, the check); in the terminal give one command per message, without mixing in File Explorer; the learner wants to build, with fewer questions before the work; easy Roman Urdu, one small task at a time, with everyday examples. The learner makes the small files by hand with File Explorer and Notepad, not with Run buttons. Keep testing short.
+- In step 03 the learner mostly asked Claude to do the work. In step 04 offer them small parts by hand, and let them choose.
+- Ideas to check again: with only tools, things still work, but a person cannot pick the note or the ready-made message themselves; attaching a resource does not teach Claude a habit, and Claude reads the attached note, it does not guess it; a tool has fields, a field has no tools (`delete_note` against `followUpDate`); what KV does and why memory is not enough; how `tools.ts` uses `note-schema.ts`; the code in `notes-store.ts` was never explained.
